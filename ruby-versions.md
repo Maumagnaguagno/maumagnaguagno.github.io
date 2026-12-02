@@ -155,6 +155,7 @@ This is a reminder of how Ruby evolves through time.
 
 ## 4.0
 - ``Array#find/rfind`` [#21678]({{ issue }}21678)
+- ``String#strip/strip!/lstrip/lstrip!/rstrip/rstrip!`` accepts character selectors [#21552]({{ issue }}21552)
 
 ## 4.1
 - ``Integer#bit_count`` [#20163]({{ issue }}20163)
