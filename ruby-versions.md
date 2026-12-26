@@ -26,7 +26,7 @@ This is a reminder of how Ruby evolves through time.
 [3.3](#33) | 2023-12-25 | 2026-04-01     | 2027-03-31
 [3.4](#34) | 2024-12-25 | TBA            | TBA
 [4.0](#40) | 2025-12-25 | TBA            | TBA
-[4.1](#41) | TBA        | TBA            | TBA
+[4.1](#41) | 2026-12-25 | TBA            | TBA
 
 {% assign issue = "https://bugs.ruby-lang.org/issues/" %}
 
